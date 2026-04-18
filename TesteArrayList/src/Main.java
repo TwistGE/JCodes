@@ -17,5 +17,9 @@ public class Main {
             System.out.println(p);
         }
 
+        lista.forEach(pessoa -> {
+            System.out.println(pessoa);
+        });
+
     }
 }
