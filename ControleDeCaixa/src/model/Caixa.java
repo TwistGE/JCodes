@@ -4,7 +4,7 @@ public class Caixa {
     private double saldo;
 
     public void sacar(double valor){
-        if (valor <= saldo) {
+        if (valor <= saldo && valor > 0) {
             saldo -= valor;
         }else{
             throw new IllegalArgumentException("Sem saldo para saque!");

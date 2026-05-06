@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"model","l":"Caixa"},{"p":"exception","l":"CaixaException"},{"p":"view","l":"CaixaView"},{"p":"<Unnamed>","l":"Gerenciar"}];updateSearchResults();
