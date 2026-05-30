@@ -18,7 +18,7 @@ public class Teste {
         for (int i =0; i<2600000; i++){
             lista.add(i);
         }
-        
+
         fim = System.currentTimeMillis();
 
         tempo = (fim-inicio) /1000.0;
